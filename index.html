@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Café Bliss - Coffee Shop</title>
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            background-color: #F3E8DD; /* soft cream */
+            margin: 0;
+            padding: 0;
+            color: #4B2E2E; /* dark coffee brown text */
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #8B5E3C, #A16B49);
+            color: #FFF8DC;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2em;
+            font-style: italic;
+            color: #FFE4B5;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #5C4033;
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        nav a {
+            color: #FFDAB9;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #FFF8DC;
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 30px 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #FDF5E6;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #8B5E3C;
+            margin-bottom: 20px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #D2B48C;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #D2B48C;
+            color: #4B2E2E;
+        }
+
+        /* Alternating row colors */
+        tr:nth-child(even) {
+            background-color: #FFFFFF; /* white */
+        }
+
+        tr:nth-child(odd) {
+            background-color: #FFF3E0; /* light coffee cream */
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+        }
+
+        /* Offers */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+            font-size: 1.1em;
+            color: #5C4033;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #5C4033;
+            color: #FFDAB9;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.95em;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>☕ Welcome to Café Bliss ☕</h1>
+        <p>Freshly brewed coffee, made with love!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Special Offers</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>Our Coffee Menu🌸</h2>
+        <table>
+            <tr>
+                <th>Image</th>
+                <th>Coffee Name</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td><img src="https://opt.toiimg.com/recuperator/img/toi/m-59806597/59806597.jpg&width=500&resizemode=4" alt="Cappuccino"></td>
+                <td>Cappuccino</td>
+                <td>Espresso with milk and creamy foam.</td>
+                <td>₹180</td>
+            </tr>
+            <tr>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTld1lvBJeZHeiN5pUc-I8fwsJaa0jw4nxKsg&s" alt="Iced Latte"></td>
+                <td>Iced Latte</td>
+                <td>Smooth espresso with steamed milk.</td>
+                <td>₹160</td>
+            </tr>
+            <tr>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1OByOa6VNmNBRo27Z0TMLXkrTPQ2NY9278Q&s" alt="Cold Coffee"></td>
+                <td>Cold Coffee</td>
+                <td>Chilled coffee with ice and cream.</td>
+                <td>₹150</td>
+            </tr>
+            <tr>
+                <td><img src="https://www.sharmispassions.com/wp-content/uploads/2012/07/espresso-coffee-recipe04-500x375.jpg" alt="Espresso"></td>
+                <td>Espresso</td>
+                <td>Strong and rich black coffee shot.</td>
+                <td>₹130</td>
+            </tr>
+            <tr>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO6VqWHp861i-BLyScRylrsInoUKK6AyfzlQ&s" alt="Mocha"></td>
+                <td>Mocha</td>
+                <td>Espresso with chocolate and milk.</td>
+                <td>₹170</td>
+            </tr>
+            <tr>
+                <td><img src="https://thissillygirlskitchen.com/wp-content/uploads/2024/12/Iced-Caramel-Latte-Recipe-10.jpg" alt="Caramel Latte"></td>
+                <td>Caramel Latte</td>
+                <td>Latte blended with rich caramel flavor.</td>
+                <td>₹190</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers">
+        <h2>Special Offers</h2>
+        <ul>
+            <li>Buy 2 Get 1 Free on Cappuccino</li>
+            <li>Free Delivery on orders above ₹500</li>
+            <li>Flat 10% Off for Students</li>
+            <li>Weekend Combo: Cold Coffee + Muffin @ ₹220</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:hello@cafebliss.com">hello@cafebliss.com</a></p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: 45 Coffee Street, Jaipur</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Café Bliss | Designed by Navya
+    </footer>
+
+</body>
+</html>
